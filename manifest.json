@@ -1,8 +1,8 @@
 {
   "id": "xiaomantin-coop",
-  "name": "双人协作闯关",
-  "version": "0.1.0",
-  "description": "横屏双人合作平台闯关小游戏：USER 操作主角，Char 作为合作队友完成机关与终点。",
+  "name": "一起过关",
+  "version": "0.2.0",
+  "description": "竖屏双人合作闯关小游戏：手动选择 Char 队友，一起移动、跳跃、踩机关、拿钥匙并抵达终点。",
   "author": "linyin8945",
   "entry": "https://raw.githubusercontent.com/linyin8945/xiaomantin/feat/co-op-platformer-v0.1/plugin.js",
   "hash": "",
