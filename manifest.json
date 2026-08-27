@@ -1,0 +1,13 @@
+{
+  "id": "xiaomantin",
+  "name": "小满庭",
+  "version": "0.1.0",
+  "description": "USER × Char 的东方田园共同生活与种植养成插件。",
+  "author": "linyin8945",
+  "entry": "https://raw.githubusercontent.com/linyin8945/xiaomantin/feat/v0.1-alpha/plugin.js",
+  "hash": "",
+  "permissions": [
+    "storage",
+    "ui"
+  ]
+}
