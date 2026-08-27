@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#eef4df" />
+    <title>小满庭</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="garden-page" aria-label="小满庭庭院">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">春三日 · 微风</p>
+            <h1>小满庭</h1>
+            <p class="motto">小满未满，日子正好。</p>
+          </div>
+          <button class="weather-pill" id="weatherBtn" aria-label="查看天气">☀︎ 晴</button>
+        </header>
+
+        <section class="garden-map" id="gardenMap">
+          <div class="mountain mountain-a"></div>
+          <div class="mountain mountain-b"></div>
+          <div class="stream"></div>
+
+          <button class="scene house" data-zone="house" aria-label="小屋">
+            <span class="roof"></span>
+            <span class="house-body"></span>
+            <span class="window"></span>
+            <span class="chimney"></span>
+            <span class="scene-label">小屋</span>
+          </button>
+
+          <button class="scene pond" data-zone="pond" aria-label="池塘">
+            <span class="pond-water"></span>
+            <span class="lily lily-a"></span>
+            <span class="lily lily-b"></span>
+            <span class="scene-label">池塘</span>
+          </button>
+
+          <button class="scene flower-bed" data-zone="flowers" aria-label="花圃">
+            <span class="flower-row">✿ ✿ ✿</span>
+            <span class="scene-label">花圃</span>
+          </button>
+
+          <button class="scene field field-a" data-zone="field-a" aria-label="南边小圃">
+            <span class="soil-lines"></span>
+            <span class="crop crop-a" id="cropA">· · · ·<br>· · · ·<br>· · · ·</span>
+            <span class="scene-label">南边小圃</span>
+          </button>
+
+          <button class="scene field field-b" data-zone="field-b" aria-label="石阶菜畦">
+            <span class="soil-lines"></span>
+            <span class="crop crop-b" id="cropB">· · ·<br>· · ·<br>· · ·</span>
+            <span class="scene-label">石阶菜畦</span>
+          </button>
+
+          <div class="tree tree-a"><span>♧</span></div>
+          <div class="tree tree-b"><span>♧</span></div>
+          <div class="cat" aria-hidden="true">ฅ</div>
+
+          <button class="char-marker" id="charMarker" aria-label="看看他在做什么">
+            <span class="char-dot"></span>
+            <span class="char-note">他在屋檐下剥豆子</span>
+          </button>
+        </section>
+
+        <section class="today-note">
+          <div class="paper-pin"></div>
+          <div>
+            <p class="note-kicker">庭中小事</p>
+            <p id="todayLine">06:42　他替你看过南边小圃。</p>
+          </div>
+          <button id="openTimeline" class="text-btn">翻一翻</button>
+        </section>
+
+        <nav class="bottom-nav" aria-label="主导航">
+          <button class="nav-item active" data-tab="garden"><span>⌂</span><small>庭院</small></button>
+          <button class="nav-item" data-tab="basket"><span>⌑</span><small>小篓</small></button>
+          <button class="nav-item" data-tab="phenology"><span>❀</span><small>物候</small></button>
+          <button class="nav-item" data-tab="journal"><span>〆</span><small>庭中记</small></button>
+        </nav>
+      </section>
+    </main>
+
+    <div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
+    <section class="bottom-sheet" id="bottomSheet" aria-live="polite" aria-label="交互面板">
+      <div class="sheet-handle"></div>
+      <div id="sheetContent"></div>
+    </section>
+
+    <script src="app.js"></script>
+  </body>
+</html>
